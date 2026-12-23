@@ -1,0 +1,9 @@
+name = "sidra"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+keep_vars = true
+
+# Create the namespace in Cloudflare (Storage & Databases > KV), then paste its ID here.
+[[kv_namespaces]]
+binding = "SIDRA_KV"
+id = "PASTE_YOUR_KV_NAMESPACE_ID"
