@@ -6,4 +6,4 @@ keep_vars = true
 # Create the namespace in Cloudflare (Storage & Databases > KV), then paste its ID here.
 [[kv_namespaces]]
 binding = "SIDRA_KV"
-id = "PASTE_YOUR_KV_NAMESPACE_ID"
+id = "04de4f89-36ce-411a-9b34-c2a70ab932e7"
